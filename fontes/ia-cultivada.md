@@ -1,6 +1,6 @@
 # IA Cultivada
 
-Uma **“IA cultivada”** é uma forma de explicar que os pesquisadores não programam diretamente cada comportamento da IA, como fariam em um software tradicional.
+Uma **“IA cultivada”** é uma forma de explicar que os pesquisadores nêo programam diretamente cada comportamento da IA, como fariam em um software tradicional.
 
 Eles criam o ambiente para ela aprender: escolhem a arquitetura, fornecem dados, definem objetivos, aplicam treinamento, feedback e muito poder computacional. A partir disso, **capacidades começam a emergir** — algumas previstas, outras surpreendentes.
 
@@ -12,7 +12,7 @@ Eles criam o ambiente para ela aprender: escolhem a arquitetura, fornecem dados,
 ### IA cultivada
 > Eu crio as condições para o sistema aprender e depois observo o que emerge.
 
-É parecido com criar uma planta. Você escolhe a semente, o solo, a água, a luz e os nutrientes. Mas você **não desenha folha por folha**. O organismo cresce seguindo um processo complexo.
+É parecido com criar uma planta. Você escolhe a semente, o solo, a água, a luz e os nutrientes. Mas você **nêo desenha folha por folha**. O organismo cresce seguindo um processo complexo.
 
 Na IA, seria algo como:
 
@@ -22,7 +22,7 @@ Na IA, seria algo como:
 
 Os próprios criadores podem saber **como treinar** o sistema sem conseguir explicar completamente **por que determinada capacidade apareceu daquela forma**.
 
-É semelhante à neurociência: conseguimos entender pequenos mecanismos, mas não necessariamente descrever completamente o comportamento global do sistema.
+É semelhante à neurociência: conseguimos entender pequenos mecanismos, mas nêo necessariamente descrever completamente o comportamento global do sistema.
 
 Ninguém escreve diretamente no código de um grande modelo:
 
@@ -37,6 +37,6 @@ O modelo é treinado em enorme escala e essas habilidades aparecem como resultad
 
 E, olhando para agentes, o passo seguinte pode ser ainda mais forte:
 
-**cultivar sistemas que pesquisam, experimentam e ajudam a cultivar a próxima geração de IAs.**
+**cultivar sistemas que pesquisam, experimentam e ajudam a cultivar a próxima geraçêo de IAs.**
 
-Essa é a ideia que se conecta ao **autoaperfeiçoamento recursivo**: sistemas de IA participando cada vez mais da pesquisa e da criação de sistemas de IA ainda melhores.
+Essa é a ideia que se conecta ao **autoaperfeiçoamento recursivo**: sistemas de IA participando cada vez mais da pesquisa e da criaçêo de sistemas de IA ainda melhores.

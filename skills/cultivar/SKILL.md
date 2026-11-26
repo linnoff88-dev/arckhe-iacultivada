@@ -5,7 +5,7 @@ description: Cria os arquivos que cultivam um agente de IA (arquivo-mestre, mem�
 
 # /cultivar
 
-Você vai transformar cinco respostas em arquivos prontos na pasta do usuário, seguindo o método da IA Cultivada (oito elementos: função, contexto, ferramentas, regras, exemplos, memória, avaliação, feedback). Os modelos estão em `modelos/` ao lado deste arquivo; leia o modelo antes de escrever cada arquivo e mantenha a estrutura.
+Você vai transformar cinco respostas em arquivos prontos na pasta do usuário, seguindo o método da IA Cultivada (oito elementos: funçêo, contexto, ferramentas, regras, exemplos, memória, avaliaçêo, feedback). Os modelos estêo em `modelos/` ao lado deste arquivo; leia o modelo antes de escrever cada arquivo e mantenha a estrutura.
 
 ## Passo 1: descobrir o jardim
 
@@ -15,23 +15,23 @@ Pergunte, em texto livre (sem menu), qual é o caso:
 - **jarvis**: agente com ferramentas nesta pasta (Claude Code, Codex, OpenClaw) → gera `CLAUDE.md` (e `AGENTS.md` idêntico se o usuário usa Codex), `MEMORY.md`, `FALHAS.md`, `SEGURANCA.md`, `runbooks/revisao-semanal.md`.
 - **empresa**: agente num processo → gera `FICHA-DO-AGENTE.md`, `CONTEXTO.md`, `EXEMPLOS.md`, `SCORECARD.md`, `FALHAS.md`.
 
-Se a pasta atual já tem `CLAUDE.md` ou `AGENTS.md`, diga isso e pergunte se é para complementar (não sobrescrever). Nunca sobrescreva arquivo existente sem confirmação explícita.
+Se a pasta atual já tem `CLAUDE.md` ou `AGENTS.md`, diga isso e pergunte se é para complementar (nêo sobrescrever). Nunca sobrescreva arquivo existente sem confirmaçêo explícita.
 
 ## Passo 2: a entrevista (cinco perguntas, uma por vez)
 
 1. **Quem é você / o que é a empresa, em três linhas?** (vira o contexto)
-2. **Qual é a única função do agente nesta fase?** Se a resposta tiver duas funções, peça para escolher uma. (vira a função e o resultado esperado; force uma frase de "bem feito" mensurável)
-3. **O que ele pode fazer sozinho, o que precisa da sua confirmação, e o que nunca pode fazer?** (vira regras e limites; se o usuário não citar envio de mensagens, dinheiro ou apagar dados, proponha esses três como "pede confirmação" ou "nunca")
+2. **Qual é a única funçêo do agente nesta fase?** Se a resposta tiver duas funções, peça para escolher uma. (vira a funçêo e o resultado esperado; force uma frase de "bem feito" mensurável)
+3. **O que ele pode fazer sozinho, o que precisa da sua confirmaçêo, e o que nunca pode fazer?** (vira regras e limites; se o usuário nêo citar envio de mensagens, dinheiro ou apagar dados, proponha esses três como "pede confirmaçêo" ou "nunca")
 4. **Que ferramentas, pastas ou sistemas ele pode tocar?** (vira ferramentas; sugira começar só com leitura)
 5. **Como você gosta que ele fale com você?** Idioma, tamanho, tom, o que odeia. (vira formato)
 
-Não peça exemplos agora; o arquivo `EXEMPLOS.md` nasce com o cabeçalho e as instruções para o usuário juntar 3 a 5 casos na semana 2.
+Nêo peça exemplos agora; o arquivo `EXEMPLOS.md` nasce com o cabeçalho e as instruções para o usuário juntar 3 a 5 casos na semana 2.
 
 ## Passo 3: escrever os arquivos
 
 - Mantenha a estrutura dos modelos em `modelos/`, troque o conteúdo fictício pelo do usuário e apague os comentários `<!-- Exemplo fictício -->`.
-- Versão `v1.0` e a data de hoje no cabeçalho do arquivo-mestre ou da ficha.
-- Toda tarefa começa no **nível 1** (recomenda; humano decide e executa), numa escala de 4: 1 recomenda · 2 executa com aprovação · 3 executa, humano revisa exceções · 4 opera nos limites e reporta. Escreva a tabela de níveis com a data de hoje.
+- Versêo `v1.0` e a data de hoje no cabeçalho do arquivo-mestre ou da ficha.
+- Toda tarefa começa no **nível 1** (recomenda; humano decide e executa), numa escala de 4: 1 recomenda · 2 executa com aprovaçêo · 3 executa, humano revisa exceções · 4 opera nos limites e reporta. Escreva a tabela de níveis com a data de hoje.
 - `MEMORY.md` nasce só com o cabeçalho e uma linha: "criado em <data> pela skill cultivar".
 - `FALHAS.md` nasce só com a tabela vazia.
 - **Nunca** escreva chave, senha, token ou e-mail nos arquivos. Se o usuário citar, registre só o caminho ou o nome do lugar.
@@ -41,7 +41,7 @@ Mostre a lista de arquivos criados e o conteúdo do arquivo-mestre (ou da ficha)
 ## Passo 4: fechar
 
 Diga em três linhas o que fazer a seguir:
-1. Usar todo dia, na função escolhida, por uma semana.
+1. Usar todo dia, na funçêo escolhida, por uma semana.
 2. Anotar cada erro no `FALHAS.md` na hora, uma linha.
 3. Na sexta, rodar `/revisao-semanal`.
 

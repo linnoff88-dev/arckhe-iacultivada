@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instala as skills cultivar e revisao-semanal. Padrão: Claude Code (~/.claude/skills). --codex: ~/.codex/skills
+# Instala as skills cultivar e revisao-semanal. Padrêo: Claude Code (~/.claude/skills). --codex: ~/.codex/skills
 set -e
 cd "$(dirname "$0")"
 DEST="$HOME/.claude/skills"

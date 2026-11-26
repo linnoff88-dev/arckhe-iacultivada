@@ -1,6 +1,6 @@
 # Scorecard: Triagem de atendimento
 
-## Quinzena: ____-__-__ a ____-__-__       Versão da ficha: v1.0
+## Quinzena: ____-__-__ a ____-__-__       Versêo da ficha: v1.0
 
 | Métrica | Valor | Anterior |
 |---|---|---|
@@ -8,14 +8,14 @@
 | Amostra revisada por atendente sênior | 20 | 20 |
 | Categoria correta | | |
 | Urgência correta | | |
-| Resposta sugerida usada sem edição | | |
-| Resposta sugerida usada com edição | | |
+| Resposta sugerida usada sem ediçêo | | |
+| Resposta sugerida usada com ediçêo | | |
 | Resposta descartada | | |
 | Erros graves (escalonamento perdido, promessa indevida) | | |
-| Tentativas de instrução detectadas | | |
+| Tentativas de instruçêo detectadas | | |
 | Custo médio por ticket | | |
 | Tempo médio de primeira resposta (com o agente) | | |
-| Satisfação do cliente na amostra | | |
+| Satisfaçêo do cliente na amostra | | |
 
 ## Falhas do período
 - 
@@ -25,7 +25,7 @@
 - Regras (ficha): 
 - Exemplos: 
 
-## Decisão
+## Decisêo
 [ ] manter nível 1   [ ] subir para nível 2 (categorias simples)   [ ] voltar nível
 
 Dono humano: __________   Data: ____-__-__

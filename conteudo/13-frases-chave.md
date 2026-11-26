@@ -10,25 +10,25 @@ Agente executa. Agente cultivado executa, é avaliado, recebe feedback e evolui.
 
 ---
 
-> **Memória não é aprendizado.**
+> **Memória nêo é aprendizado.**
 
-Guardar que o usuário prefere respostas curtas é personalização. Registrar um erro, corrigir a regra e medir o resultado é cultivo.
+Guardar que o usuário prefere respostas curtas é personalizaçêo. Registrar um erro, corrigir a regra e medir o resultado é cultivo.
 
 ---
 
-> **A ferramenta não é cultivada. A arquitetura é.**
+> **A ferramenta nêo é cultivada. A arquitetura é.**
 
 O mesmo Claude, Codex ou Gemini pode funcionar de maneira tradicional ou cultivada. Depende do sistema construído ao redor.
 
 ---
 
-> **Execução sem avaliação gera repetição.**
+> **Execuçêo sem avaliaçêo gera repetiçêo.**
 
 Um agente pode trabalhar 24 horas por dia e repetir o mesmo erro milhares de vezes.
 
 ---
 
-> **Feedback transforma experiência em evolução.**
+> **Feedback transforma experiência em evoluçêo.**
 
 Sem feedback estruturado, experiência vira apenas histórico. Com feedback, vira melhoria.
 
@@ -36,7 +36,7 @@ Sem feedback estruturado, experiência vira apenas histórico. Com feedback, vir
 
 > **O modelo é a semente. O sistema é o jardim.**
 
-Você não desenha folha por folha. Você prepara o solo, fornece condições e cultiva.
+Você nêo desenha folha por folha. Você prepara o solo, fornece condições e cultiva.
 
 ---
 
@@ -46,15 +46,15 @@ Modelos mudam, saem do ar, ficam obsoletos. O jardim — contexto, regras, exemp
 
 ---
 
-> **Autonomia deve ser conquistada por evidência, não por confiança.**
+> **Autonomia deve ser conquistada por evidência, nêo por confiança.**
 
 Promover um agente para mais autonomia exige scorecard, taxa de erro e consistência medida.
 
 ---
 
-> **Quem melhora não é a semente. É o jardim.**
+> **Quem melhora nêo é a semente. É o jardim.**
 
-O modelo não altera seus pesos a cada interação. O que evolui é o contexto, as regras, a memória, as ferramentas.
+O modelo nêo altera seus pesos a cada interaçêo. O que evolui é o contexto, as regras, a memória, as ferramentas.
 
 ---
 

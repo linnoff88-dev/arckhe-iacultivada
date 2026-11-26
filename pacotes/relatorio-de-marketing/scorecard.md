@@ -1,6 +1,6 @@
 # Scorecard: Relatório de marketing
 
-## Quinzena: ____-__-__ a ____-__-__       Versão da ficha: v1.0
+## Quinzena: ____-__-__ a ____-__-__       Versêo da ficha: v1.0
 
 | Métrica | Valor | Anterior |
 |---|---|---|
@@ -11,7 +11,7 @@
 | Destaques que faltaram (coordenador adicionou) | | |
 | Hipóteses confirmadas depois | | |
 | Correções de tom | | |
-| Erros graves (número inventado, comparação injusta não avisada) | | |
+| Erros graves (número inventado, comparaçêo injusta nêo avisada) | | |
 | Tempo do coordenador por relatório (antes / depois) | | |
 | Custo médio por relatório | | |
 
@@ -23,7 +23,7 @@
 - Regras (ficha): 
 - Exemplos: 
 
-## Decisão
+## Decisêo
 [ ] manter nível 1   [ ] subir para nível 2 (relatório interno)   [ ] voltar nível
 
 Dono humano: __________   Data: ____-__-__
