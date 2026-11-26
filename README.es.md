@@ -2,19 +2,19 @@
 
 🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español
 
-[![IA Cultivada](assets/banner.jpg)](https://inematds.github.io/iacultivada/es/)
+[![IA Cultivada](assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/es/)
 
 Los modelos de IA se **cultivan, no se construyen**: los laboratorios crean las condiciones (arquitectura, datos, objetivo, cómputo, entrenamiento, feedback) y las capacidades emergen. Este proyecto toma esa idea y muestra **cómo aplicarla** en tres jardines: la vida personal, tu Jarvis (asistente personal agéntico) y los negocios.
 
 ## 📖 Página del proyecto
 
-**https://inematds.github.io/iacultivada/es/**
+**https://linnoff88-dev.github.io/arckhe-/es/**
 
 ## Qué hay aquí
 
 | Carpeta | Contenido |
 |---|---|
-| `index.html` | La página única (landing + contenido), autocontenida, estándar INEMA. |
+| `index.html` | La página única (landing + contenido), autocontenida, estándar ARCKHÉ. |
 | `conteudo/` | Los capítulos en markdown: `00-conceito`, `01-vida-pessoal`, `02-jarvis`, `03-negocios`, `04-kit-pratico`. |
 | `pesquisa/relatorio-pesquisa.md` | Investigación profunda (sept/2026): origen del concepto, automejora recursiva, adopción en las empresas, agentes personales, críticas. Con fuentes y con lo que **no** fue posible confirmar. |
 | `fontes/` | Los dos textos de partida: *IA Cultivada* e *IA Cultivada en las Empresas*. |
@@ -23,16 +23,16 @@ Los modelos de IA se **cultivan, no se construyen**: los laboratorios crean las 
 | `gerador/` | Generador de ficha del agente, contexto, ejemplos, scorecard y diario de fallos (página estática). |
 | `diagnostico/` | Diagnóstico de madurez del cultivo: ocho preguntas, nota, por dónde empezar, kit indicado. |
 | `pacotes/` | Paquetes de agentes por área: calificador de leads (completo, con prompt de sistema y flujo n8n) y tres livianos. Modelos, no ejecutados contra un CRM o n8n reales. |
-| `capa/capa.png` | Portada oficial del catálogo INEMA. |
+| `capa/capa.png` | Portada oficial del catálogo ARCKHÉ. |
 | `assets/` | Banner e imagen hero. |
 
 ## Soluciones listas
 
 | | Dónde |
 |---|---|
-| Kits para descargar | https://inematds.github.io/iacultivada/es/kits/ |
-| Generador de ficha | https://inematds.github.io/iacultivada/es/gerador/ |
-| Diagnóstico | https://inematds.github.io/iacultivada/es/diagnostico/ |
+| Kits para descargar | https://linnoff88-dev.github.io/arckhe-/es/kits/ |
+| Generador de ficha | https://linnoff88-dev.github.io/arckhe-/es/gerador/ |
+| Diagnóstico | https://linnoff88-dev.github.io/arckhe-/es/diagnostico/ |
 | Skills | `git clone` + `skills/install.sh` (o `--codex`) |
 | Paquetes | `pacotes/` |
 
@@ -46,4 +46,4 @@ Los ocho elementos del cultivo: **función, contexto, herramientas, reglas, ejem
 
 ## Licencia
 
-Contenido educativo de [INEMA.CLUB](https://inema.club). Se puede compartir con atribución.
+Contenido educativo de [ARCKHÉ AI](https://ARCKHÉ AI). Se puede compartir con atribución.

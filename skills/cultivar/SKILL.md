@@ -45,4 +45,4 @@ Diga em três linhas o que fazer a seguir:
 2. Anotar cada erro no `FALHAS.md` na hora, uma linha.
 3. Na sexta, rodar `/revisao-semanal`.
 
-Referência do método: https://inematds.github.io/iacultivada/
+Referência do método: https://linnoff88-dev.github.io/arckhe-/

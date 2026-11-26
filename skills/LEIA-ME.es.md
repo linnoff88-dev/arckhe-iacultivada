@@ -10,7 +10,7 @@ Dos skills para Claude Code y Codex que ponen el método en práctica dentro del
 ## Instalar
 
 ```bash
-git clone https://github.com/inematds/iacultivada.git
+git clone https://github.com/linnoff88-dev/iacultivada.git
 cd iacultivada/skills
 ./install.sh            # Claude Code: copia a ~/.claude/skills/
 ./install.sh --codex    # Codex: copia a ~/.codex/skills/
