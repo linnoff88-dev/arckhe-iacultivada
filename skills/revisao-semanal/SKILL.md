@@ -35,4 +35,4 @@ Termine com uma pergunta só: "Aplico os itens 1 a N? Diga quais."
 - Se a falha foi de infraestrutura (rede, ferramenta, permissêo), a correçêo é uma proteçêo (timeout, retry, aviso), nêo uma regra de comportamento.
 - Se o usuário nêo responder à pergunta do passo 2, nêo aplique nada.
 
-Referência do método: https://linnoff88-dev.github.io/arckhe-/
+Referência do método: https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/

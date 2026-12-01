@@ -2,13 +2,13 @@
 
 🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 Español
 
-[![IA Cultivada](assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/es/)
+[![IA Cultivada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/es/)
 
 Los modelos de IA se **cultivan, no se construyen**: los laboratorios crean las condiciones (arquitectura, datos, objetivo, cómputo, entrenamiento, feedback) y las capacidades emergen. Este proyecto toma esa idea y muestra **cómo aplicarla** en tres jardines: la vida personal, tu Jarvis (asistente personal agéntico) y los negocios.
 
 ## 📖 Página del proyecto
 
-**https://linnoff88-dev.github.io/arckhe-/es/**
+**https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/es/**
 
 ## Qué hay aquí
 
@@ -30,9 +30,9 @@ Los modelos de IA se **cultivan, no se construyen**: los laboratorios crean las 
 
 | | Dónde |
 |---|---|
-| Kits para descargar | https://linnoff88-dev.github.io/arckhe-/es/kits/ |
-| Generador de ficha | https://linnoff88-dev.github.io/arckhe-/es/gerador/ |
-| Diagnóstico | https://linnoff88-dev.github.io/arckhe-/es/diagnostico/ |
+| Kits para descargar | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/es/kits/ |
+| Generador de ficha | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/es/gerador/ |
+| Diagnóstico | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/es/diagnostico/ |
 | Skills | `git clone` + `skills/install.sh` (o `--codex`) |
 | Paquetes | `pacotes/` |
 
