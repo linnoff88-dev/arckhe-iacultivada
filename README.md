@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸ÅÂ± IA Cultivada ê¢â¬â nêÂ£o se programa, se cultiva
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -70,6 +70,6 @@ ConteêÂºdo educacional do [ARCKHÉ AI](https://ARCKHÉ AI). Pode compartilh
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
