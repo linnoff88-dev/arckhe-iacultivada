@@ -46,4 +46,4 @@ Los ocho elementos del cultivo: **función, contexto, herramientas, reglas, ejem
 
 ## Licencia
 
-Contenido educativo de [ARCKHÉ AI](https://ARCKHÉ AI). Se puede compartir con atribución.
+Contenido educativo de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Se puede compartir con atribución.

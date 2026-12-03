@@ -46,4 +46,4 @@ The eight elements of cultivation: **role, context, tools, rules, examples, memo
 
 ## License
 
-Educational content from [ARCKHÉ AI](https://ARCKHÉ AI). Share with attribution.
+Educational content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Share with attribution.
