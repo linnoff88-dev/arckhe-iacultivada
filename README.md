@@ -59,4 +59,4 @@ Conteúdo educacional do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-iac
 
 ## Vídeo completo
 
-[Assistir ao vídeo explicativo com o Nei (10 min)](https://linnoff88-dev.github.io/arckhe-iacultivada/videos/). Ilustrações, capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-iacultivada/guia/).
+[Assistir ao vídeo explicativo com o Nei (10 min)](https://linnoff88-dev.github.io/arckhe-iacultivada/videos/). Ilustrações, capítulos e legendas. Produzido com [Explicavideos](https://linnoff88-dev.github.io/arckhe-iacultivada/).

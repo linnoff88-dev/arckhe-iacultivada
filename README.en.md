@@ -2,13 +2,13 @@
 
 🇧🇷 [Português](README.md) · 🇺🇸 English · 🇪🇸 [Español](README.es.md)
 
-[![IA Cultivada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/en/)
+[![IA Cultivada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-iacultivada/en/)
 
 AI models are **grown, not built**: the labs create the conditions (architecture, data, objective, compute, training, feedback) and the capabilities emerge. This project takes that idea and shows **how to apply it** in three gardens: personal life, your Jarvis (agentic personal assistant), and business.
 
 ## 📖 Project page
 
-**https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/en/**
+**https://linnoff88-dev.github.io/arckhe-iacultivada/en/**
 
 ## What's here
 
@@ -30,9 +30,9 @@ AI models are **grown, not built**: the labs create the conditions (architecture
 
 | | Where |
 |---|---|
-| Kits to download | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/en/kits/ |
-| Agent card generator | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/en/gerador/ |
-| Diagnostic | https://linnoff88-dev.github.io/arckhe-iacultivada/arckhe-/en/diagnostico/ |
+| Kits to download | https://linnoff88-dev.github.io/arckhe-iacultivada/en/kits/ |
+| Agent card generator | https://linnoff88-dev.github.io/arckhe-iacultivada/en/gerador/ |
+| Diagnostic | https://linnoff88-dev.github.io/arckhe-iacultivada/en/diagnostico/ |
 | Skills | `git clone` + `skills/install.sh` (or `--codex`) |
 | Packages | `pacotes/` |
 
